@@ -1,0 +1,22 @@
+{
+  "projects": {
+    "default": "sangibu-82d14"
+  },
+  "targets": {
+    "PROJECT_ID": {
+      "hosting": {
+        "twentyHead": [
+          "twenty-head"
+        ]
+      }
+    },
+    "sangibu-82d14": {
+      "hosting": {
+        "twenty-head": [
+          "twenty-head"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
